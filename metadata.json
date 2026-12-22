@@ -1,0 +1,6 @@
+{
+  "name": "COD Shield — AI Order Confirmation & RTO Killer",
+  "description": "AI order verification, risk scoring, and WhatsApp-style COD confirmation platform for Pakistani e-commerce stores to reduce fake orders and Return to Origin (RTO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
